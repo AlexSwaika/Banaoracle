@@ -5,8 +5,11 @@
 //for our oracle method to work, I need the png in binary code.
 struct Banana_Package png_to_binary(char *str){
     //Open the "file" (the banana)
-    FILE *file = fopen(*str, "rb");
-    if (!file) printf("banana png failed to open in png_to_binary");
+    FILE *file = fopen(str, "rb");
+    if (!file){
+        perror("couldnt open banana png");
+        exit(1);
+    }
 
     //Read the "file"
     fseek(file, 0, SEEK_END); //put the file pointer at the start of the file, and move to the end
