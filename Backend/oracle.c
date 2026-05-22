@@ -7,7 +7,7 @@ struct Banana_Package png_to_binary(char *str){
     //Open the "file" (the banana)
     FILE *file = fopen(str, "rb");
     if (!file){
-        perror("couldnt open banana png");
+        perror("Couldn't open or find the banana png.");
         exit(1);
     }
 
