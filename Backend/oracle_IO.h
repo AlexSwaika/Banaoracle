@@ -1,5 +1,5 @@
-#ifndef ORACLEIO_H 
-#define ORACLEIO_H //define the func
+#ifndef ORACLE_IO_H 
+#define ORACLE_IO_H //define the func
  
 struct Banana_Package{
     unsigned char* buffer_pointer;

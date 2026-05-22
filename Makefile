@@ -1,7 +1,7 @@
 CC = gcc
 CFLAGS = -Wall -Wextra -g
 
-SRC = main.c Backend/oracleIO.c 
+SRC = main.c Backend/oracle_IO.c Backend/oracle_user.c
 OUT = banoracle
 
 all:
