@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "oracle.h"
+#include "oracleIO.h"
 
 //for our oracle method to work, I need the png in binary code.
 struct Banana_Package png_to_binary(char *str){
