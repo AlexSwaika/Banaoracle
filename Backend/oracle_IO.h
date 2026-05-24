@@ -2,7 +2,7 @@
 #define ORACLE_IO_H //define the func
  
 struct Banana_Package{
-    unsigned char* buffer_pointer;
+    const char* buffer_pointer;
     int length;
 };
 

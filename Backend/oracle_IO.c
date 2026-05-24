@@ -17,7 +17,7 @@ struct Banana_Package png_to_binary(char *str){
     rewind(file); //move pointer back to the beginning 
 
     //put the banana file binary into a buffer
-    unsigned char *buffer = (unsigned char *) malloc(fileSize);
+    char *buffer = (char *)malloc(fileSize);
     fread(buffer, 1, fileSize, file); //we has the banana
 
     struct Banana_Package s;

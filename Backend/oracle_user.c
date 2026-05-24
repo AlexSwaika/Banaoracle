@@ -110,7 +110,7 @@ int string_to_value(char input_string[]){
     ['?'] = 2,
 
     [' '] = 2,     // space
-    ['\n'] = 4,    // enter/newline
+    ['\n'] = 0,    // enter/newline not calculated because i kept forgetting fgets puts a new line in at the end
     ['\t'] = 6     // tab
     };
 
