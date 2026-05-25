@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include "Backend/oracle_IO.h"
 #include "Backend/oracle_user.h"
-#include "Frontend/temp_user_input.h"
+#include "Temporary_Files/temp_user_input.h"
 #include "Backend/oracle_chosen_string.h"
 
 int main(){
@@ -11,6 +11,10 @@ int main(){
     int user_value = string_to_value(terminal_input());
     struct chosen_binary binary_chosen = banana_chosen(png_bin.buffer_pointer, user_value);
 
+
+
+
+    
     //----------------------PRINT CALLS FOR TESTING----------------------
 
     //this prints the binary out, 
