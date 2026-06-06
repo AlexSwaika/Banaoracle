@@ -1,20 +1,19 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "Backend/oracle_IO.h"
-#include "Backend/oracle_user.h"
+#include "Backend/png_to_binary.h"
+#include "Backend/user_value.h"
 #include "Temporary_Files/temp_user_input.h"
-#include "Backend/oracle_chosen_string.h"
+#include "Backend/final_string.h"
+#include <sqlite3.h>
 
 int main(){
     
-    struct Banana_Package png_bin = png_to_binary("Backend/Load_Bearing_Banana.png");
+    struct Banana_Png_Data png_bin = png_to_binary("Backend/Load_Bearing_Banana.png");
     int user_value = string_to_value(terminal_input());
-    struct chosen_binary binary_chosen = banana_chosen(png_bin.buffer_pointer, user_value);
+    struct chosen_binary_string binary_chosen = choose_binary_string(png_bin.buffer_pointer, user_value);
 
 
 
-
-    
     //----------------------PRINT CALLS FOR TESTING----------------------
 
     //this prints the binary out, 
@@ -31,7 +30,7 @@ int main(){
     //prints out the array of chosen banana png hex decimals
     printf("The chosen portion of the banana png in binary is:\n");
     for(int i = 0; i < binary_chosen.binary_length; i++){
-        printf("%02X ", (unsigned char)binary_chosen.binary_pointer[i]);
+        printf("%X ", (unsigned char)binary_chosen.binary_pointer[i]);
     }
     printf("\n\n\n\n\n\n"); 
     

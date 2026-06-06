@@ -1,9 +1,9 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "oracle_IO.h"
+#include "png_to_binary.h"
 
 //for our oracle method to work, I need the png in binary code.
-struct Banana_Package png_to_binary(char *str){
+struct Banana_Png_Data png_to_binary(char *str){
     //Open the "file" (the banana)
     FILE *file = fopen(str, "rb");
     if (!file){
@@ -20,10 +20,10 @@ struct Banana_Package png_to_binary(char *str){
     char *buffer = (char *)malloc(fileSize);
     fread(buffer, 1, fileSize, file); //we has the banana
 
-    struct Banana_Package s;
-    s.buffer_pointer = buffer;
-    s.length = fileSize;
+    struct Banana_Png_Data final_struct;
+    final_struct.buffer_pointer = buffer;
+    final_struct.length = fileSize;
 
-    return s;
+    return final_struct;
     
 }

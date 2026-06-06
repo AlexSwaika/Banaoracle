@@ -17,7 +17,7 @@ char* terminal_input(){
         while ((flush_var = getchar()) != '\n' && flush_var != EOF); //get rid of rest of char from input
         //SET FLAG HERE (to trigger banana being like (im not reading that)
         printf("Temp Flag\n");
-    }
+    } 
 
     return user_input; 
 }
