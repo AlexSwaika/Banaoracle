@@ -3,4 +3,6 @@
 
 char* terminal_input();
 
+extern int long_question_flag;
+
 #endif
