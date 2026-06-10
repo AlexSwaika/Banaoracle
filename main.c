@@ -13,7 +13,7 @@ int main(){
     struct Banana_Png_Data png_bin = png_to_binary("Backend/Load_Bearing_Banana.png");
     int user_value = string_to_value(terminal_input());
     struct chosen_binary_string binary_chosen = choose_binary_string(png_bin.buffer_pointer, user_value);
-    int binary_decimal = hexadecimal_to_decimal(binary_chosen.binary_pointer);
+    int binary_decimal = hexadecimal_to_decimal(binary_chosen.binary_pointer, binary_chosen.binary_length);
 
 
     //----------------------PRINT CALLS FOR TESTING----------------------
@@ -40,6 +40,7 @@ int main(){
     printf("The chosen final decimal value of the binary is:\n");
     printf("%d",binary_decimal);
     printf("\n\n");
+
 
     free((void *)png_bin.buffer_pointer); //before ending program we should free so no memory leak (we cast to void to get rid of free error)
     free((void *)binary_chosen.binary_pointer);
